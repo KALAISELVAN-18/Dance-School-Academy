@@ -1,0 +1,419 @@
+.class-register-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.class-register-container {
+  width: 100%;
+  max-width: 1100px;
+  height: 90vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.class-register-image {
+  background: linear-gradient(135deg, rgba(0, 150, 199, 0.9), rgba(0, 180, 216, 0.9)),
+              url('https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=800&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+}
+
+.image-overlay {
+  text-align: center;
+  color: white;
+}
+
+.image-overlay h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.image-overlay p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.class-register-box {
+  padding: 40px 50px;
+  overflow-y: auto;
+}
+
+.class-register-box h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.class-register-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+}
+
+.class-register-form {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #0096c7;
+  box-shadow: 0 0 0 3px rgba(0, 150, 199, 0.1);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #0096c7, #00b4d8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 150, 199, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0, 150, 199, 0.4);
+}
+
+.class-register-footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.back-home {
+  color: #0096c7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-home:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 968px) {
+  .class-register-container {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+  }
+  
+  .class-register-image {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .class-register-page {
+    padding: 30px 15px;
+  }
+  
+  .class-register-box {
+    padding: 40px 30px;
+  }
+
+  .class-register-box h1 {
+    font-size: 2rem;
+  }
+}
+
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+  animation: fadeIn 0.8s ease;
+}
+
+.success-animation {
+  margin-bottom: 30px;
+}
+
+.checkmark {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 3;
+  stroke: #4CAF50;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0px 0px 0px #4CAF50;
+  animation: fill 0.4s ease-in-out 0.4s forwards, scale 0.3s ease-in-out 0.9s both;
+  position: relative;
+  margin: 0 auto;
+}
+
+.checkmark-circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 3;
+  stroke-miterlimit: 10;
+  stroke: #4CAF50;
+  fill: none;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 3px solid #4CAF50;
+}
+
+.checkmark-stem {
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+  position: absolute;
+  width: 20px;
+  height: 3px;
+  background: #4CAF50;
+  left: 35px;
+  top: 48px;
+  transform: rotate(45deg);
+  transform-origin: left;
+  opacity: 0;
+}
+
+.checkmark-kick {
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.9s forwards;
+  position: absolute;
+  width: 35px;
+  height: 3px;
+  background: #4CAF50;
+  left: 50px;
+  top: 55px;
+  transform: rotate(-45deg);
+  transform-origin: left;
+  opacity: 0;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes scale {
+  0%, 100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes fill {
+  100% {
+    box-shadow: inset 0px 0px 0px 60px #4CAF50;
+  }
+}
+
+.success-content {
+  max-width: 600px;
+}
+
+.success-title {
+  font-size: 3.5rem;
+  background: linear-gradient(45deg, #2C3E50, #8E44AD, #2980B9, #27AE60, #E67E22);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 20px;
+  font-weight: 800;
+  animation: bounceIn 0.8s ease 0.5s both, gradientShift 3s ease-in-out infinite;
+  text-shadow: 0 0 30px rgba(44, 62, 80, 0.5);
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 2px;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+.success-message {
+  font-size: 1.5rem;
+  background: linear-gradient(45deg, #34495E, #9B59B6, #3498DB, #16A085);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 30px;
+  animation: slideUp 0.6s ease 0.7s both, gradientShift 3s ease-in-out infinite;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 0 0 20px rgba(52, 73, 94, 0.3);
+}
+
+.class-highlight {
+  background: linear-gradient(45deg, #8E44AD, #2980B9, #27AE60, #E67E22);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  font-size: 1.6rem;
+  animation: gradientShift 2s ease-in-out infinite;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.success-details {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  animation: slideUp 0.6s ease 0.9s both;
+}
+
+.success-details p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.success-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: slideUp 0.6s ease 1.1s both;
+}
+
+.home-btn,
+.register-another-btn {
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.home-btn {
+  background: linear-gradient(135deg, #0096c7, #00b4d8);
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 150, 199, 0.3);
+}
+
+.register-another-btn {
+  background: white;
+  color: #0096c7;
+  border: 2px solid #0096c7;
+}
+
+.home-btn:hover,
+.register-another-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 150, 199, 0.4);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .class-register-container {
+    max-width: 100%;
+  }
+  
+  .class-register-box {
+    padding: 30px 20px;
+  }
+  
+  .class-register-box h1 {
+    font-size: 1.8rem;
+  }
+  
+  .success-title {
+    font-size: 2rem;
+  }
+  
+  .success-buttons {
+    flex-direction: column;
+  }
+  
+  .home-btn,
+  .register-another-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}

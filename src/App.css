@@ -1,0 +1,416 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Modern Button Styles */
+.modern-btn {
+  position: relative;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #0096c7, #00b4d8);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 150, 199, 0.3);
+}
+
+.modern-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 150, 199, 0.4);
+}
+
+/* Glass Morphism Effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #0096c7, #00b4d8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Party Lights Animation */
+.party-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.light {
+  position: absolute;
+  animation: icebergLight 4s linear infinite;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 0 0 25px rgba(70, 130, 180, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: linear-gradient(144deg, #ffffff, #f0f8ff, #e0f6ff, #b0e0e6);
+  will-change: transform;
+}
+
+/* Star Shape */
+.light.star {
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  background: linear-gradient(144deg, #ffffff, #e0f6ff, #87ceeb, #b0e0e6);
+}
+
+/* Snowflake Shape */
+.light.snowflake {
+  background: linear-gradient(45deg, #ffffff, #f0f9ff, #e0f6ff, #87ceeb);
+  clip-path: polygon(50% 0%, 55% 25%, 80% 20%, 60% 40%, 100% 50%, 60% 60%, 80% 80%, 55% 75%, 50% 100%, 45% 75%, 20% 80%, 40% 60%, 0% 50%, 40% 40%, 20% 20%, 45% 25%);
+}
+
+.light.snowflake-type2 {
+  background: linear-gradient(90deg, #ffffff, #f0f9ff, #b0e0e6, #87ceeb);
+  clip-path: polygon(50% 0%, 65% 25%, 100% 25%, 75% 50%, 100% 75%, 65% 75%, 50% 100%, 35% 75%, 0% 75%, 25% 50%, 0% 25%, 35% 25%);
+}
+
+.light.snowflake-type3 {
+  background: linear-gradient(135deg, #ffffff, #e0f6ff, #87ceeb, #5f9ea0);
+  clip-path: polygon(50% 0%, 58% 20%, 80% 20%, 64% 35%, 72% 55%, 50% 45%, 28% 55%, 36% 35%, 20% 20%, 42% 20%);
+}
+
+.light.snowflake-type4 {
+  background: linear-gradient(180deg, #ffffff, #f0f8ff, #b0e0e6, #4682b4);
+  clip-path: polygon(50% 0%, 70% 30%, 100% 30%, 75% 55%, 85% 85%, 50% 70%, 15% 85%, 25% 55%, 0% 30%, 30% 30%);
+}
+
+.light.snowflake-type5 {
+  background: linear-gradient(270deg, #ffffff, #e0f6ff, #87ceeb, #4682b4);
+  clip-path: polygon(50% 0%, 62% 18%, 90% 18%, 70% 38%, 82% 62%, 50% 50%, 18% 62%, 30% 38%, 10% 18%, 38% 18%);
+}
+
+.light.snowflake-type6 {
+  background: linear-gradient(315deg, #ffffff, #f0f8ff, #b0e0e6, #5f9ea0);
+  clip-path: polygon(50% 0%, 67% 22%, 95% 22%, 73% 44%, 88% 78%, 50% 60%, 12% 78%, 27% 44%, 5% 22%, 33% 22%);
+}
+
+.light:nth-child(1) {
+  left: 10%;
+  animation-delay: 0s;
+  animation-duration: 3s;
+  width: 18px;
+  height: 18px;
+}
+
+.light:nth-child(2) {
+  left: 20%;
+  animation-delay: 0.5s;
+  animation-duration: 3.5s;
+  width: 14px;
+  height: 14px;
+}
+
+.light:nth-child(3) {
+  left: 30%;
+  animation-delay: 1s;
+  animation-duration: 4s;
+  width: 20px;
+  height: 20px;
+}
+
+.light:nth-child(4) {
+  left: 40%;
+  animation-delay: 1.5s;
+  animation-duration: 3.2s;
+  width: 16px;
+  height: 16px;
+}
+
+.light:nth-child(5) {
+  left: 50%;
+  animation-delay: 2s;
+  animation-duration: 3.8s;
+  width: 15px;
+  height: 15px;
+}
+
+.light:nth-child(6) {
+  left: 60%;
+  animation-delay: 2.5s;
+  animation-duration: 3.3s;
+  width: 22px;
+  height: 22px;
+}
+
+.light:nth-child(7) {
+  left: 70%;
+  animation-delay: 3s;
+  animation-duration: 4.2s;
+  width: 12px;
+  height: 12px;
+}
+
+.light:nth-child(8) {
+  left: 80%;
+  animation-delay: 3.5s;
+  animation-duration: 3.7s;
+  width: 17px;
+  height: 17px;
+}
+
+.light:nth-child(9) {
+  left: 90%;
+  animation-delay: 4s;
+  animation-duration: 3.4s;
+  width: 19px;
+  height: 19px;
+}
+
+.light:nth-child(10) {
+  left: 15%;
+  animation-delay: 0.8s;
+  animation-duration: 3.9s;
+  width: 13px;
+  height: 13px;
+}
+
+.light:nth-child(11) {
+  left: 25%;
+  animation-delay: 1.2s;
+  animation-duration: 3.6s;
+  width: 16px;
+  height: 16px;
+}
+
+.light:nth-child(12) {
+  left: 35%;
+  animation-delay: 2.3s;
+  animation-duration: 4.1s;
+  width: 14px;
+  height: 14px;
+}
+
+.light:nth-child(13) {
+  left: 45%;
+  animation-delay: 1.8s;
+  animation-duration: 3.4s;
+  width: 18px;
+  height: 18px;
+}
+
+.light:nth-child(14) {
+  left: 55%;
+  animation-delay: 0.3s;
+  animation-duration: 3.7s;
+  width: 15px;
+  height: 15px;
+}
+
+.light:nth-child(15) {
+  left: 65%;
+  animation-delay: 2.8s;
+  animation-duration: 4.3s;
+  width: 17px;
+  height: 17px;
+}
+
+@keyframes icebergLight {
+  0% {
+    top: -20px;
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+    transform: scale(1) rotate(15deg);
+  }
+  90% {
+    opacity: 0.8;
+    transform: scale(1.1) rotate(345deg);
+  }
+  100% {
+    top: 100vh;
+    opacity: 0;
+    transform: scale(0.5) rotate(360deg);
+  }
+}
+
+/* Disco Ball Effect */
+.disco-ball {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, #silver, #gold, #silver);
+  border-radius: 50%;
+  animation: discoBall 8s linear infinite;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+  z-index: 2;
+  pointer-events: none;
+}
+
+@keyframes discoBall {
+  0% {
+    transform: rotate(0deg) scale(1);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+  }
+  25% {
+    transform: rotate(90deg) scale(1.1);
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.7);
+  }
+  50% {
+    transform: rotate(180deg) scale(1);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+  }
+  75% {
+    transform: rotate(270deg) scale(1.1);
+    box-shadow: 0 0 35px rgba(255, 105, 180, 0.8);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+  }
+}
+
+/* Sparkle Effects */
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  animation: sparkleMove 6s linear infinite;
+  box-shadow: 0 0 10px white;
+}
+
+.sparkle:nth-child(odd) {
+  animation-delay: -2s;
+}
+
+.sparkle:nth-child(even) {
+  animation-delay: -4s;
+}
+
+@keyframes sparkleMove {
+  0% {
+    transform: translateY(100vh) translateX(0) scale(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(90vh) translateX(10px) scale(1);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(10vh) translateX(-10px) scale(1);
+  }
+  100% {
+    transform: translateY(0) translateX(0) scale(0);
+    opacity: 0;
+  }
+}
+
+.App {
+  width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+}
+
+.App::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+  position: relative;
+}
+
+h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 50px;
+  color: #2c3e50;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #0096c7, #00b4d8);
+  border-radius: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+}
